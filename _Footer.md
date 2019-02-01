@@ -1,0 +1,1 @@
+_disclaimere _: `This Bot library is intended to be used as is and does not guarantee any particular outcome or profit of any kind. Use it at your own risk!`
