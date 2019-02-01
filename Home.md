@@ -1,1 +1,40 @@
-Welcome to the Trading-KillerBot wiki!
+# Welcome to the Trading-KillerBot wiki here you will find some useful information!
+
+# LONG
+To go long on a currency means that you buy it, hoping that the price will rise. A long position is expressed in terms of the base currency.
+
+# SHORT
+To go short on a currency means that you sell it, hoping for a decline in the market price. A short position is usually expressed in terms of the base currency.
+
+# LOTS
+A lot is the minimum quantity of a security that may be traded.
+1 lot is usually equal to 100,000 units of the base currency you are trading.
+EURUSD 0.01 standard lots is 1% of 100,000 or 1000 EUR
+
+TradingLotPercentage = 0.01
+AccountBaseCurrency = EUR 
+LotValue = 100,000 EUR
+CurrencyPair = [EUR]/USD 
+InvestmentperTrade in CurrencyPair =  TradingLotPercentage * 100,000 EUR = 1000 EUR
+InvestmentperTrade =  (0.01*100)/100 * 100,000 EUR
+
+# PIPS
+A pip is the smallest amount by which a currency quote can change.
+PipValue = 0.0001 
+AccountBaseCurrency = EUR 
+CurrencyPair = EUR/USD 
+ExchangeRate = 1.08962 (EUR/USD) 
+LotSize = 1 Lot (100'000 EUR(AccountBaseCurrency)) 
+
+PipValue = PipValue / ExchangeRate * LotSize 
+PipValue = (0.0001 / 1.08962) * 100000 = €9.18
+
+# MARGIN
+A margin account, involves borrowing **money** to increase the possible return on investment. Investors often use margin accounts when they want to invest in equities by using the leverage of borrowed money to control a larger position than they'd otherwise by able to control with their own invested capital.
+
+# LEVERAGE
+As a trader, it is crucial that you understand both the benefits AND the **pitfalls ** of trading with leverage.
+Using a ratio of 100:1 as an example, means that it is possible to enter into a trade for up to $100 for every $1 in your account.
+If your trade moves in the opposite direction, leverage will AMPLIFY your potential losses.
+>You’ll be broke faster than Mike Tyson can chew your ear off.
+ 
