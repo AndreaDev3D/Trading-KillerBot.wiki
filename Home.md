@@ -52,3 +52,15 @@ LEVERAGE | % CHANGE IN CURRENCY PAIR | % CHANGE IN ACCOUNT
 
 Let’s say you bought(long) EURUSD and it goes up by 1% from 120.00 to 121.20.
 If you trade one standard $100K lot, here is how leverage would affect your return:
+
+LEVERAGE | MARGIN REQUIRED | % CHANGE IN ACCOUNT
+------------ | ------------- | -------------
+500:1 | $5,000 | +500%
+100:1 | $1,000 | +100%
+50:1 | $2,000 | +50%
+33:1 | $3,000 | +33%
+20:1 | $5,000 | +20%
+10:1 | $10,000 | +10%
+5:1 | $20,000 | +5%
+3:1 | $33,000 | +3%
+1:1 | $100,000 | +1%
