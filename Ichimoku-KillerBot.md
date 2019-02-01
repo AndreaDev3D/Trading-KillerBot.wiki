@@ -92,7 +92,7 @@ NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  |
 	* LongPosiotion= 2
 	* ShortPosition= 3
 * OpenType
-	* 3Signals = 1
+	* AllSignals = 1
 	* StrongCross = 2
 	* WeakCross = 3
 	* BreakoutKumo = 4
@@ -105,6 +105,7 @@ NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  |
 	* KijunStrong = 4
 	* Kumo = 5
 	* Profit= 6
+	* NoProfitClose = 7
 
 * StopLossType
 	* WeakTenkan = 1
@@ -113,7 +114,8 @@ NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  |
 	* KijunStrong = 4
 	* KumoWeak = 5
 	* KumoStrong = 6
-	* Stoploss= 7
+	* Stoploss = 7
+	* NoStoploss = 8
 
 # HOW TO INSTALL
 WIP
