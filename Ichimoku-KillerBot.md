@@ -10,64 +10,64 @@
 		1. Se (Tenkan < kijun) and both < (spanA and spanB) and (chiku < (SpanAPast e SpanBPast)) and (SpanAFuture < SpanBFuture)
  
 * se Long  :
-	* CloseOn && isRoe
-		* WeakTenkanClose
-			CandleCrossTenkan = 1 == ClosePosition() CandleCrossTenkan = 0
-		* TenkanStrongClose
-			CandleOutTenkan = 1 == ClosePosition() CandleOutTenkan = 0
-		* WeakKijunClose
-			CandleCrossKijun = 1 == ClosePosition() CandleCrossKijun = 0
-		* KijunStrongClose
-			CandleOutKijun = 1  == ClosePosition() CandleOutKijun = 0
-		* KumoClose
-			CandleVsSpanA = -1 || CandleVsSpanB = -1  ClosePosition()
-		* ProfitClose
-			ClosePosition()
-	* StoplossOn && !isRoe
-		* WeakTenkan
-			CandleCrossTenkan = 1  == ClosePosition() CandleCrossTenkan = 0
-		* TenkanStrong
-			CandleOutTenkan = 1 	ClosePosition()	CandleOutTenkan = 0
-		* WeakKijun
-			CandleCrossKijun = 1 == ClosePosition() CandleCrossKijun = 0
-		* KijunStrong
-			CandleOutKijun = 1 == ClosePosition()  CandleOutKijun = 0
-		* KumoWeak
-			CandleVsSpanA = -1 && CandleVsSpanB = -1 == ClosePosition() 
-		* KumoStrong
-			CandleVsSpanA = -1 && CandleVsSpanA = -1 && CandleKumoOut = -1 ==  ClosePosition()
-		* Stoploss
-			ClosePosition()
+	* CloseOn and isRoe
+		* WeakTenkanClose :
+			* Se(CandleCrossTenkan = 1) allora ClosePosition() CandleCrossTenkan = 0
+		* TenkanStrongClose :
+			* Se(CandleOutTenkan = 1 ) allora ClosePosition() CandleOutTenkan = 0
+		* WeakKijunClose :
+			* Se(CandleCrossKijun = 1 ) allora ClosePosition() CandleCrossKijun = 0
+		* KijunStrongClose :
+			* Se(CandleOutKijun = 1  ) allora ClosePosition() CandleOutKijun = 0
+		* KumoClose :
+			* Se(CandleVsSpanA = -1 || CandleVsSpanB = -1 ) allora ClosePosition()
+		* ProfitClose :
+			* ClosePosition()
+	* StoplossOn and isNotRoe
+		* WeakTenkan :
+			* Se(CandleCrossTenkan = 1  ) allora ClosePosition() CandleCrossTenkan = 0
+		* TenkanStrong :
+			* Se(CandleOutTenkan = 1 ) allora ClosePosition()	CandleOutTenkan = 0
+		* WeakKijun :
+			* Se(CandleCrossKijun = 1 ) allora ClosePosition() CandleCrossKijun = 0
+		* KijunStrong :
+			* Se(CandleOutKijun = 1 ) allora ClosePosition()  CandleOutKijun = 0
+		* KumoWeak :
+			* Se(CandleVsSpanA = -1 and CandleVsSpanB = -1 ) allora ClosePosition() 
+		* KumoStrong :
+			* Se(CandleVsSpanA = -1 and CandleVsSpanA = -1 and CandleKumoOut = -1 ) allora  ClosePosition()
+		* Stoploss :
+			* ClosePosition()
 		
 * se Short  :
-	* CloseOn && isRoe
-		* WeakTenkanClose
-			CandleCrossTenkan = -1 ClosePosition() CandleCrossTenkan = 0
-		* TenkanStrongClose
-			CandleOutTenkan = -1 == ClosePosition() CandleOutTenkan = 0
-		* WeakKijunClose
-			CandleCrossKijun = -1   == ClosePosition() CandleCrossKijun = 0
-		* KijunStrongClose
-			CandleOutKijun = -1  == ClosePosition() CandleOutKijun = 0
-		* KumoClose
-			CandleVsSpanA = 1 || CandleVsSpanB = 1  ClosePosition()
-		* ProfitClose
-			ClosePosition()
-	* StoplossOn && !isRoe
-		* WeakTenkan
-			CandleOutTenkan = -1 	ClosePosition()	CandleOutTenkan = 0
-		* TenkanStrong
-			CandleCrossTenkan = -1  == ClosePosition() CandleCrossTenkan = 0
-		* WeakKijun
-			CandleCrossKijun = -1 == ClosePosition()  CandleCrossKijun = 0
-		* KijunStrong
-			CandleOutKijun = -1 == ClosePosition()  CandleOutKijun = 0
-		* KumoWeak
-			CandleVsSpanA = 1 && CandleVsSpanB = 1 == ClosePosition() 
-		* KumoStrong
-			CandleVsSpanA = 1  && CandleVsSpanB = 1  && CandleKumoOut = 1  == ClosePosition()
-		* Stoploss
-			ClosePosition()
+	* CloseOn and isRoe
+		* WeakTenkanClose :
+			* Se(CandleCrossTenkan = -1 ) allora ClosePosition() CandleCrossTenkan = 0
+		* TenkanStrongClose :
+			* Se(CandleOutTenkan = -1 ) allora ClosePosition() CandleOutTenkan = 0
+		* WeakKijunClose :
+			* Se(CandleCrossKijun = -1 ) allora ClosePosition() CandleCrossKijun = 0
+		* KijunStrongClose :
+			* Se(CandleOutKijun = -1 ) allora ClosePosition() CandleOutKijun = 0
+		* KumoClose :
+			* Se(CandleVsSpanA = 1 || CandleVsSpanB = 1 ) allora ClosePosition()
+		* ProfitClose :
+			* ClosePosition()
+	* StoplossOn and isNotRoe
+		* WeakTenkan :
+			* CandleOutTenkan = -1 ) allora	ClosePosition()	CandleOutTenkan = 0
+		* TenkanStrong :
+			* Se(CandleCrossTenkan = -1  ) allora ClosePosition() CandleCrossTenkan = 0
+		* WeakKijun :
+			* Se(CandleCrossKijun = -1 ) allora ClosePosition()  CandleCrossKijun = 0
+		* KijunStrong :
+			* Se(CandleOutKijun = -1 ) allora ClosePosition()  CandleOutKijun = 0
+		* KumoWeak :
+			* Se(CandleVsSpanA = 1 and CandleVsSpanB = 1 ) allora ClosePosition() 
+		* KumoStrong :
+			* Se(CandleVsSpanA = 1  and CandleVsSpanB = 1  and CandleKumoOut = 1  ) allora ClosePosition()
+		* Stoploss :
+			* ClosePosition()
   	
 # PROPERTY
 Property | Meaning | Default
