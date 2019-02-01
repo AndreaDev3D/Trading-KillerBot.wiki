@@ -1,15 +1,23 @@
 >[HOME](https://github.com/AndreaDev3D/Trading-KillerBot)
 
 # LOGIC
-* se NoPosition:
-	* Long:
-		* Se (Low > (SpanA e SpanB)) and (chiku > (SpanAPast e SpanBPast)) and (SpanAFuture > SpanBFuture)
-		* Se (Tenkan > kijun) and both > (spanA > spanB) and (chiku > (SpanAPast e SpanBPast)) and (SpanAFuture > SpanBFuture)
-	* Short:
-		1. Se (High < (SpanA e SpanB)) and (chiku < di (SpanAPast e SpanBPast)) and (SpanAFuture < SpanBFuture)
-		1. Se (Tenkan < kijun) and both < (spanA and spanB) and (chiku < (SpanAPast e SpanBPast)) and (SpanAFuture < SpanBFuture)
- 
-* se Long  :
+* se NoPosition  :
+	* 3Signals :
+		* Se(ChikouVsKumoPast = 1  and KumoFuture = 1  and CandleVsSpanA = 1  and CandleVsSpanB  = 1 and CandleKumoOut = 1 ) LongPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandleKumoOut= 0
+		* Se(ChikouVsKumoPast = -1 and KumoFuture = -1 and CandleVsSpanA = -1 and CandleVsSpanB  = -1 and CandleKumoOut = -1 ) ShortPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandleKumoOut= 0
+	* StrongCross :
+		* Se(ChikouVsKumoPast = 1  and KumoFuture = 1  and TenkanKijunStrongCross = 1 )  LongPosition() TenkanKijunStrongCross = 0
+		* Se(ChikouVsKumoPast = -1 and KumoFuture = -1 and TenkanKijunStrongCross = -1 ) ShortPosition() TenkanKijunStrongCross= 0
+	* WeakCross :
+		* Se(TenkanKijunWeakCross = 1, il minimo della candela al presente = maggiore di tenkan e kijun ) LongPosition() TenkanKijunWeakCross = 0
+		* Se(TenkanKijunWeakCross = -1, il massimo della candela al presente = minore di tenkan e kijun ) ShortPosition() TenkanKijunWeakCross = 0
+	* BreakoutKumo :
+		* Se(CandleVsSpanA = 1, il valore di CandleVsSpanB = 1, il valore di  CandleKumoOut = 1 )  LongPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandleKumoOut = 0
+		* Se(CandleVsSpanA = -1, il valore di CandleVsSpanB = -1, il valore di  CandleKumoOut = -1 )  ShortPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandleKumoOut= 0
+	* TwistKumoFutura :
+		* Se(KumoFuture = 1 ) LongPosition() KumoFuture = 0
+		* Se(KumoFuture = -1 ) ShortPosition() KumoFuture = 0
+* se LongPosition :
 	* CloseOn and isRoe
 		* WeakTenkanClose :
 			* Se(CandleCrossTenkan = 1) allora ClosePosition() CandleCrossTenkan = 0
@@ -39,7 +47,7 @@
 		* Stoploss :
 			* ClosePosition()
 		
-* se Short  :
+* se ShortPosition :
 	* CloseOn and isRoe
 		* WeakTenkanClose :
 			* Se(CandleCrossTenkan = -1 ) allora ClosePosition() CandleCrossTenkan = 0
@@ -79,6 +87,10 @@ StopLossInPips | Amount min di pips per chiudere la posizione in negativo | 250
 NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  | true
 
 # TYPE
+* PositionType
+	* NoPosition= 1
+	* LongPosiotion= 2
+	* ShortPosition= 3
 * OpenType
 	* 3Signals = 1
 	* StrongCross = 2
