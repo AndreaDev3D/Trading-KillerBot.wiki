@@ -33,8 +33,22 @@ PipValue = (0.0001 / 1.08962) * 100000 = €9.18
 A margin account, involves borrowing **money** to increase the possible return on investment. Investors often use margin accounts when they want to invest in equities by using the leverage of borrowed money to control a larger position than they'd otherwise by able to control with their own invested capital.
 
 # LEVERAGE
-As a trader, it is crucial that you understand both the benefits AND the **pitfalls ** of trading with leverage.
+As a trader, it is crucial that you understand both the benefits AND the **pitfalls** of trading with leverage.
 Using a ratio of 100:1 as an example, means that it is possible to enter into a trade for up to $100 for every $1 in your account.
 If your trade moves in the opposite direction, leverage will AMPLIFY your potential losses.
 >You’ll be broke faster than Mike Tyson can chew your ear off.
- 
+
+LEVERAGE | % CHANGE IN CURRENCY PAIR | % CHANGE IN ACCOUNT
+------------ | ------------- | -------------
+500:1 | 1% | 500%
+100:1 | 1% | 100%
+50:1 | 1% | 50%
+33:1 | 1% | 33%
+20:1 | 1% | 20%
+10:1 | 1% | 10%
+5:1 | 1% | 5%
+3:1 | 1% | 3%
+1:1 | 1% | 1%
+
+Let’s say you bought(long) EURUSD and it goes up by 1% from 120.00 to 121.20.
+If you trade one standard $100K lot, here is how leverage would affect your return:
