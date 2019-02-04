@@ -121,6 +121,6 @@ NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  |
 WIP
 
 # DOWNLOAD
->[Ichimoku KillerBot.ex5)](https://github.com/AndreaDev3D/Trading-KillerBot/raw/master/MT5%20Bot/Ichimoku%20KillerBot.ex5)
+>[Ichimoku KillerBot.ex5](https://github.com/AndreaDev3D/Trading-KillerBot/raw/master/MT5%20Bot/Ichimoku%20KillerBot.ex5)
 
 ##### disclaimere : This Bot library is intended to be used as is and does not guarantee any particular outcome or profit of any kind. Use it at your own risk!
