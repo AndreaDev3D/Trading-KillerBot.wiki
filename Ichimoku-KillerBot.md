@@ -1,5 +1,14 @@
 >[HOME](https://github.com/AndreaDev3D/Trading-KillerBot)
 
+# CONDITION
+Condition | Meaning 
+------------ | ------------- 
+ChikouVsKumoPast | Se la Chikou e sopra la kumo = 1<br/>Se la Chikou e sotto la kumo = -1 
+KumoFuture | Se Kumo Futura é Green = 1<br/>Se Kumo Futura é Red = -1
+CandleVsSpanA | Se la candela attraversa Span A dal basso verso l'alto = 1<br/>Se la candela attraversa Span A dall'alto verso il basso = -1
+CandleVsSpanB | Se la candela attraversa Span B dal basso verso l'alto = 1<br/>Se la candela attraversa Span B dall'alto verso il basso = -1
+CandlevsKumo | Se low é sopra la Kumo = 1<br/>Se high e sotto la Kumo = -1
+
 # LOGIC
 * se NoPosition  :
 	* 3Signals :
