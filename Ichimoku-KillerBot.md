@@ -141,8 +141,8 @@ OpenType | Value | Color
 AllSignals | 1 | Red
 StrongCross | 2 | Red
 WeakCross | 3 | Red
-BreakoutKumo | 4 | Red
-TwistKumoFutura | 5 | Red
+KumoBreakout | 4 | Red
+KumoTwistFutura | 5 | Red
 
 ClosingType | Value | Color
 ------------ | ------------- | ------------- 
