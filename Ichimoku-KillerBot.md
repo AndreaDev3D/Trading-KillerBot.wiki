@@ -140,6 +140,9 @@ Stoploss | 7 | Red
 NoStoploss | 8 | Red
 
 # SCREENSHOT
+TenkanKijunCrossWeak Long
+![TenkanKijunCrossWeak](https://image.prntscr.com/image/j4KR3Y2JSzqaVZr9U2CRTA.jpg)
+
 TenkanKijunCrossWeak Short
 ![TenkanKijunCrossWeak](https://image.prntscr.com/image/pf3joOwjQ3qimTggW9GRmw.jpg)
 
