@@ -1,4 +1,4 @@
->[HOME](https://github.com/AndreaDev3D/Trading-KillerBot)  | [PROPERTY](#PROPERTY) | [LOGIC](#LOGIC)
+>[HOME](https://github.com/AndreaDev3D/Trading-KillerBot)  | [CONDITION](#CONDITION) | [PROPERTY](#PROPERTY) | [LOGIC](#LOGIC) | [TYPE](#TYPE) | [SCREENSHOT](#SCREENSHOT)
 
 # CONDITION
 Condition | Meaning 
