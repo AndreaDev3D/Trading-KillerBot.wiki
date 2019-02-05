@@ -109,35 +109,57 @@ NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  |
 	* NoPosition= 1
 	* LongPosiotion= 2
 	* ShortPosition= 3
-* OpenType
-	* AllSignals = 1
-	* StrongCross = 2
-	* WeakCross = 3
-	* BreakoutKumo = 4
-	* TwistKumoFutura = 5
 
-* ClosingType
-	* WeakTenkan = 1
-	* TenkanStrong = 2
-	* WeakKijun = 3
-	* KijunStrong = 4
-	* Kumo = 5
-	* Profit= 6
-	* NoProfitClose = 7
+OpenType | Value | Color
+------------ | ------------- | ------------- 
+AllSignals | 1 | Red
+StrongCross | 2 | Red
+WeakCross | 3 | Red
+BreakoutKumo | 4 | Red
+TwistKumoFutura | 5 | Red
 
-* StopLossType
-	* WeakTenkan = 1
-	* TenkanStrong = 2
-	* WeakKijun = 3
-	* KijunStrong = 4
-	* KumoWeak = 5
-	* KumoStrong = 6
-	* Stoploss = 7
-	* NoStoploss = 8
+ClosingType | Value | Color
+------------ | ------------- | ------------- 
+WeakTenkan | 1 | Red
+TenkanStrong | 2 | Red
+WeakKijun | 3 | Red
+KijunStrong | 4 | Red
+Kumo | 5 | Red
+Profit| 6 | Red
+NoProfitClose | 7 | Red
+
+StopLossType | Value | Color
+------------ | ------------- | ------------- 
+WeakTenkan | 1 | Red
+TenkanStrong | 2 | Red
+WeakKijun | 3 | Red
+KijunStrong | 4 | Red
+KumoWeak | 5 | Red
+KumoStrong | 6 | Red
+Stoploss | 7 | Red
+NoStoploss | 8 | Red
 
 # SCREENSHOT
-TenkanKijunCrossWeak
-![TenkanKijunCrossWeak](https://image.prntscr.com/image/j4KR3Y2JSzqaVZr9U2CRTA.jpg)
+TenkanKijunCrossWeak Short
+![TenkanKijunCrossWeak](https://image.prntscr.com/image/pf3joOwjQ3qimTggW9GRmw.jpg)
+
+TenkanKijunCrossStrong Short
+![TenkanKijunCrossStrong](https://image.prntscr.com/image/XfOxfqasQkGgKoFAvgyFKA.jpg)
+
+TenkanKijunCrossStrong Long
+![TenkanKijunCrossStrong](https://image.prntscr.com/image/XFrVKNvwTYqw-DDJJiwbJA.jpg)
+
+TenkanStrongClose Long
+![TenkanStrongClose](https://image.prntscr.com/image/xq5g-BZoQpCU3TMALHUE-w.jpg)
+
+TenkanStrongClose Short
+![TenkanStrongClose](https://image.prntscr.com/image/77SdxxU1QtWmIhaCEQ1OWw.jpg)
+
+TenkanWeakClose Long
+![TenkanWeakClose](https://image.prntscr.com/image/zYz84N5DSyuzYs_mtoEw7Q.jpg)
+
+TenkanWeakClose Short
+![TenkanWeakClose](https://image.prntscr.com/image/k4lFYrOwT3a3AethKLWAqA.jpg)
 
 # HOW TO INSTALL
 WIP
