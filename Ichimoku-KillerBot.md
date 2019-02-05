@@ -8,6 +8,16 @@ KumoFuture | Se Kumo Futura é Green = 1<br/>Se Kumo Futura é Red = -1
 CandleVsSpanA | Se la candela attraversa Span A dal basso verso l'alto = 1<br/>Se la candela attraversa Span A dall'alto verso il basso = -1
 CandleVsSpanB | Se la candela attraversa Span B dal basso verso l'alto = 1<br/>Se la candela attraversa Span B dall'alto verso il basso = -1
 CandlevsKumo | Se low é sopra la Kumo = 1<br/>Se high e sotto la Kumo = -1
+CandleVsTenkan | Se low é sopra la Tenkan = 1<br/>Se high e sotto la Tenkan = -1
+CandleVsKijun | Se low é sopra la Kijun = 1<br/>Se high e sotto la Kijun = -1
+TenkanVsKumo | Se Tenkan é sopra la Kumo = 1<br/>Se Tenkan e sotto la Kumo = -1
+KijunVsKumo | Se Kijun é sopra la Kumo = 1<br/>Se Kijun e sotto la Kumo = -1
+TenkanCrossUp | Se Tenkan crossa verso l'alto la kijun = 1<br/>
+TenkanCrossDown | Se Tenkan crossa verso il basso la kijun = -1<br/>
+TenkanKijunWeakCross | Se c'é stato un TenkanCrossUp e Tenkan e kijun sono sotto Kumo = 1<br/>Se c'é stato un TenkanCrossDown e Tenkan e kijun sono sopra Kumo = -1
+TenkanKijunStrongCross | Se c'é stato un TenkanCrossUp e Tenkan e kijun sono sopra Kumo = 1<br/>Se c'é stato un TenkanCrossDown e Tenkan e kijun sono sotto Kumo = -1
+TenkanCandleCross | Se Tenkan attraversa una candela green = 1<br/>Se Tenkan attraversa una candela red = -1
+KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attraversa una candela red = -1
 
 # LOGIC
 * se NoPosition  :
