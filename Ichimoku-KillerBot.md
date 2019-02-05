@@ -102,7 +102,32 @@ OnlySignal | Send only signal and NO POSITION will be opened | true
 TradingLot | Amount di Standard lot da investire | 0.01
 MinProfitInPips | Amount min di pips per chiudere la posizione in positivo | 300
 StopLossInPips | Amount min di pips per chiudere la posizione in negativo | 250
-NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  | true
+OpenType | ------------- | ------------- 
+AllSignals | OpenType n1 | true
+StrongCross | 2 | false
+WeakCross | 3 | false
+KumoBreakout | 4 | false
+KumoTwistFutura | 5 | false
+ClosingType | ------------- | ------------- 
+TenkanWeak | 1 | true
+TenkanStrong | 2 | false
+KijunWeak | 3 | false
+KijunStrong | 4 | false
+Kumo | 5 | false
+Profit| 6 | false
+NoProfitClose | 7 | false 
+StopLossType | ------------- | ------------- 
+WeakTenkan | 1 | true
+TenkanStrong | 2 | false
+WeakKijun | 3 | false
+KijunStrong | 4 | false
+KumoWeak | 5 | false
+KumoStrong | 6 | false
+Stoploss | 7 | false
+NoStoploss | 8 | false
+Telegram Enable | Se `true` il bot invia aggiornamenti su posizioni e deal  | false
+Telegram Token | Il Token del vostro telegram bot  | string
+Telegram ChatID | Il vostro telegram chat ID | string
 
 # TYPE
 PositionType| Value
