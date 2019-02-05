@@ -115,7 +115,6 @@ KijunWeak | 3 | false
 KijunStrong | 4 | false
 Kumo | 5 | false
 Profit| 6 | false
-NoProfitClose | 7 | false 
 StopLossType | ------------- | ------------- 
 TenkanWeak | 1 | true
 TenkanStrong | 2 | false
@@ -124,7 +123,6 @@ KijunStrong | 4 | false
 KumoWeak | 5 | false
 KumoStrong | 6 | false
 Stoploss | 7 | false
-NoStoploss | 8 | false
 Telegram Enable | Se `true` il bot invia aggiornamenti su posizioni e deal  | false
 Telegram Token | Il Token del vostro telegram bot  | string
 Telegram ChatID | Il vostro telegram chat ID | string
@@ -152,7 +150,6 @@ KijunWeak | 3 | Red
 KijunStrong | 4 | Red
 Kumo | 5 | Red
 Profit| 6 | Red
-NoProfitClose | 7 | Red
 
 StopLossType | Value | Color
 ------------ | ------------- | ------------- 
@@ -163,7 +160,6 @@ KijunStrong | 4 | Red
 KumoWeak | 5 | Red
 KumoStrong | 6 | Red
 Stoploss | 7 | Red
-NoStoploss | 8 | Red
 
 # SCREENSHOT
 TenkanKijunCrossWeak Long
