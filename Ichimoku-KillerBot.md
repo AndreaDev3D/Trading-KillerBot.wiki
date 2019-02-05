@@ -135,6 +135,10 @@ NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  |
 	* Stoploss = 7
 	* NoStoploss = 8
 
+# SCREENSHOT
+TenkanKijunCrossWeak
+![TenkanKijunCrossWeak](https://image.prntscr.com/image/j4KR3Y2JSzqaVZr9U2CRTA.jpg)
+
 # HOW TO INSTALL
 WIP
 
