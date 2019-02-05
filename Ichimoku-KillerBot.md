@@ -4,7 +4,7 @@
 Condition | Meaning 
 ------------ | ------------- 
 ChikouVsKumoPast | Se la Chikou e sopra la kumo = 1<br/>Se la Chikou e sotto la kumo = -1 
-KumoFuture | Se SpanA é sopra SpanB = 1<br/>Se SpanA é sotto di SpanB = -1
+KumoFuture | Se SpanA é sopra SpanB = 1<br/>Se SpanA é sotto SpanB = -1
 CandleVsSpanA | Se la candela attraversa Span A dal basso verso l'alto = 1<br/>Se la candela attraversa Span A dall'alto verso il basso = -1
 CandleVsSpanB | Se la candela attraversa Span B dal basso verso l'alto = 1<br/>Se la candela attraversa Span B dall'alto verso il basso = -1
 CandlevsKumo | Se low é sopra la Kumo = 1<br/>Se high e sotto la Kumo = -1
