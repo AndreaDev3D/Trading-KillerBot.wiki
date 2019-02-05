@@ -105,10 +105,11 @@ StopLossInPips | Amount min di pips per chiudere la posizione in negativo | 250
 NotificationEnable | Se `true` il bot invia aggiornamenti su posizioni e deal  | true
 
 # TYPE
-* PositionType
-	* NoPosition= 1
-	* LongPosiotion= 2
-	* ShortPosition= 3
+PositionType| Value
+------------ | -------------
+NoPosition | 1
+LongPosiotion | 2
+ShortPosition | 3
 
 OpenType | Value | Color
 ------------ | ------------- | ------------- 
