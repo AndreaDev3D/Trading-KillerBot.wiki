@@ -1,5 +1,3 @@
-[PROPERTY](#PROPERTY)  
-[LOGIC](#LOGIC)  
 [HOME](https://github.com/AndreaDev3D/Trading-KillerBot)  
 [CONDITION](#CONDITION)  
 [PROPERTY](#PROPERTY)  
