@@ -21,7 +21,7 @@ KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attrav
 
 # LOGIC
 * se NoPosition  :
-	* 3Signals :
+	* AllSignals :
 		* Se(ChikouVsKumoPast = 1  and KumoFuture = 1  and CandleVsSpanA = 1  and CandleVsSpanB  = 1 and CandleKumoOut = 1 ) LongPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandleKumoOut= 0
 		* Se(ChikouVsKumoPast = -1 and KumoFuture = -1 and CandleVsSpanA = -1 and CandleVsSpanB  = -1 and CandleKumoOut = -1 ) ShortPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandleKumoOut= 0
 	* StrongCross :
