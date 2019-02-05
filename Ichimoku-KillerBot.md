@@ -13,7 +13,7 @@ CandleVsKijun | Se low é sopra la Kijun = 1<br/>Se high e sotto la Kijun = -1
 TenkanVsKumo | Se Tenkan é sopra la Kumo = 1<br/>Se Tenkan e sotto la Kumo = -1
 KijunVsKumo | Se Kijun é sopra la Kumo = 1<br/>Se Kijun e sotto la Kumo = -1
 TenkanKijunCross | Se Tenkan crossa verso l'alto la kijun = 1<br/>Se Tenkan crossa verso il basso la kijun = -1
-TenkanKijunCrossWeak | Se c'é stato un TenkanCrossUp e Tenkan e kijun sono sotto Kumo = 1<br/>Se c'é stato un TenkanCrossDown e Tenkan e kijun sono sopra Kumo = -1
+TenkanKijunCrossWeak | Se TenkanKijunCross = 1 e Tenkan e kijun sono sotto Kumo = 1<br/>Se TenkanKijunCross = -1 e Tenkan e kijun sono sopra Kumo = -1
 TenkanKijunCrossStrong | Se TenkanKijunCross = 1 e Tenkan e kijun sono sopra Kumo = 1<br/>Se TenkanKijunCross = -1 e Tenkan e kijun sono sotto Kumo = -1
 TenkanCandleCross | Se Tenkan attraversa una candela green = 1<br/>Se Tenkan attraversa una candela red = -1
 KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attraversa una candela red = -1
