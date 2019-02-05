@@ -117,9 +117,9 @@ Kumo | 5 | false
 Profit| 6 | false
 NoProfitClose | 7 | false 
 StopLossType | ------------- | ------------- 
-WeakTenkan | 1 | true
+TenkanWeak | 1 | true
 TenkanStrong | 2 | false
-WeakKijun | 3 | false
+KijunWeak | 3 | false
 KijunStrong | 4 | false
 KumoWeak | 5 | false
 KumoStrong | 6 | false
@@ -146,9 +146,9 @@ TwistKumoFutura | 5 | Red
 
 ClosingType | Value | Color
 ------------ | ------------- | ------------- 
-WeakTenkan | 1 | Red
+TenkanWeak | 1 | Red
 TenkanStrong | 2 | Red
-WeakKijun | 3 | Red
+KijunWeak | 3 | Red
 KijunStrong | 4 | Red
 Kumo | 5 | Red
 Profit| 6 | Red
@@ -156,9 +156,9 @@ NoProfitClose | 7 | Red
 
 StopLossType | Value | Color
 ------------ | ------------- | ------------- 
-WeakTenkan | 1 | Red
+TenkanWeak | 1 | Red
 TenkanStrong | 2 | Red
-WeakKijun | 3 | Red
+KijunWeak | 3 | Red
 KijunStrong | 4 | Red
 KumoWeak | 5 | Red
 KumoStrong | 6 | Red
