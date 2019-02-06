@@ -21,62 +21,62 @@ KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attrav
 # LOGIC
 * OpenType  :
 	* AllSignals :
-		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND CandleVsSpanA = 1  AND CandleVsSpanB  = 1 AND CandlevsKumo = 1 ) LongPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
-		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND CandleVsSpanA = -1 AND CandleVsSpanB  = -1 AND CandlevsKumo = -1 ) ShortPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
+		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND CandleVsSpanA = 1  AND CandleVsSpanB  = 1 AND CandlevsKumo = 1 )<br/>LONG AND CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
+		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND CandleVsSpanA = -1 AND CandleVsSpanB  = -1 AND CandlevsKumo = -1 )<br/>SHORT AND CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
 	* StrongCross :
-		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND TenkanKijunCrossStrong = 1 )  LongPosition() TenkanKijunCrossStrong = 0
-		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND TenkanKijunCrossStrong = -1 ) ShortPosition() TenkanKijunCrossStrong= 0
+		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND TenkanKijunCrossStrong = 1 )<br/>LONG TenkanKijunCrossStrong = 0
+		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND TenkanKijunCrossStrong = -1 )<br/>SHORT TenkanKijunCrossStrong= 0
 	* WeakCross :
-		* Se(TenkanKijunCrossWeak = 1, il minimo della candela al presente = maggiore di tenkan e kijun ) LongPosition() TenkanKijunCrossWeak = 0
-		* Se(TenkanKijunCrossWeak = -1, il massimo della candela al presente = minore di tenkan e kijun ) ShortPosition() TenkanKijunCrossWeak = 0
+		* Se(TenkanKijunCrossWeak = 1, il minimo della candela al presente = maggiore di tenkan e kijun )<br/>LONG AND TenkanKijunCrossWeak = 0
+		* Se(TenkanKijunCrossWeak = -1, il massimo della candela al presente = minore di tenkan e kijun )<br/>SHORT AND TenkanKijunCrossWeak = 0
 	* BreakoutKumo :
-		* Se(CandleVsSpanA = 1, il valore di CandleVsSpanB = 1, il valore di  CandlevsKumo = 1 )  LongPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo = 0
-		* Se(CandleVsSpanA = -1, il valore di CandleVsSpanB = -1, il valore di  CandlevsKumo = -1 )  ShortPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
+		* Se(CandleVsSpanA = 1, il valore di CandleVsSpanB = 1, il valore di  CandlevsKumo = 1 )<br/>LONG AND CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo = 0
+		* Se(CandleVsSpanA = -1, il valore di CandleVsSpanB = -1, il valore di  CandlevsKumo = -1 )<br/>SHORT AND CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
 	* TwistKumoFutura :
-		* Se(KumoFuture = 1 ) LongPosition() KumoFuture = 0
-		* Se(KumoFuture = -1 ) ShortPosition() KumoFuture = 0
+		* Se(KumoFuture = 1 ) LONG KumoFuture = 0
+		* Se(KumoFuture = -1 ) SHORT KumoFuture = 0
 
 * CloseType AND isRoe
 	* TenkanWeak :
-		* LONG : Se(TenkanCandleCross = 1) allora ClosePosition TenkanCandleCross = 0
-		* SHORT: Se(TenkanCandleCross = -1 ) allora ClosePosition TenkanCandleCross = 0
+		* LONG : Se(TenkanCandleCross = 1) allora CLOSE AND TenkanCandleCross = 0
+		* SHORT: Se(TenkanCandleCross = -1 ) allora CLOSE AND TenkanCandleCross = 0
 	* TenkanStrong :
-		* LONG : Se(CandleVsTenkan = 1 ) allora ClosePosition CandleVsTenkan = 0
-		* SHORT: Se(CandleVsTenkan = -1 ) allora ClosePosition CandleVsTenkan = 0
+		* LONG : Se(CandleVsTenkan = 1 ) allora CLOSE AND CandleVsTenkan = 0
+		* SHORT: Se(CandleVsTenkan = -1 ) allora CLOSE AND CandleVsTenkan = 0
 	* KijunWeak :
-		* LONG : Se(KijunCandleCross= 1 ) allora ClosePosition KijunCandleCross= 0
-		* SHORT: Se(KijunCandleCross= -1 ) allora ClosePosition KijunCandleCross= 0
+		* LONG : Se(KijunCandleCross= 1 ) allora CLOSE AND KijunCandleCross= 0
+		* SHORT: Se(KijunCandleCross= -1 ) allora CLOSE AND KijunCandleCross= 0
 	* KijunStrong :
-		* LONG : Se(CandleVsKijun = 1  ) allora ClosePosition CandleVsKijun = 0
-		* SHORT: Se(CandleVsKijun = -1 ) allora ClosePosition CandleVsKijun = 0
+		* LONG : Se(CandleVsKijun = 1  ) allora CLOSE AND CandleVsKijun = 0
+		* SHORT: Se(CandleVsKijun = -1 ) allora CLOSE AND CandleVsKijun = 0
 	* Kumo :
-		* LONG : Se(CandleVsSpanA = -1 OR CandleVsSpanB = -1 ) allora ClosePosition
-		* SHORT: Se(CandleVsSpanA = 1 OR CandleVsSpanB = 1 ) allora ClosePosition
+		* LONG : Se(CandleVsSpanA = -1 OR CandleVsSpanB = -1 ) allora CLOSE
+		* SHORT: Se(CandleVsSpanA = 1 OR CandleVsSpanB = 1 ) allora CLOSE
 	* ProfitClose :
-		* LONG : ClosePosition
-		* SHORT: ClosePosition
+		* LONG : CLOSE
+		* SHORT: CLOSE
 * StopLossType AND isNotRoe
 	* TenkanWeak :
-		* LONG : Se(TenkanCandleCross = 1  ) allora ClosePosition TenkanCandleCross = 0
-		* SHORT: Se(CandleVsTenkan = -1 ) allora	ClosePosition	CandleVsTenkan = 0
+		* LONG : Se(TenkanCandleCross = 1  ) allora CLOSE AND TenkanCandleCross = 0
+		* SHORT: Se(CandleVsTenkan = -1 ) allora	CLOSE AND CandleVsTenkan = 0
 	* TenkanStrong :
-		* LONG : Se(CandleVsTenkan = 1 ) allora ClosePosition	CandleVsTenkan = 0
-		* SHORT: Se(TenkanCandleCross = -1  ) allora ClosePosition TenkanCandleCross = 0
+		* LONG : Se(CandleVsTenkan = 1 ) allora CLOSE  ANDCandleVsTenkan = 0
+		* SHORT: Se(TenkanCandleCross = -1  ) allora CLOSE AND TenkanCandleCross = 0
 	* KijunWeak :
-		* LONG : Se(KijunCandleCross= 1 ) allora ClosePosition KijunCandleCross= 0
-		* SHORT: Se(KijunCandleCross= -1 ) allora ClosePosition  KijunCandleCross= 0
+		* LONG : Se(KijunCandleCross= 1 ) allora CLOSE AND KijunCandleCross= 0
+		* SHORT: Se(KijunCandleCross= -1 ) allora CLOSE AND  KijunCandleCross= 0
 	* KijunStrong :
-		* LONG : Se(CandleVsKijun = 1 ) allora ClosePosition  CandleVsKijun = 0
-		* SHORT: Se(CandleVsKijun = -1 ) allora ClosePosition  CandleVsKijun = 0
+		* LONG : Se(CandleVsKijun = 1 ) allora CLOSE AND CandleVsKijun = 0
+		* SHORT: Se(CandleVsKijun = -1 ) allora CLOSE AND CandleVsKijun = 0
 	* KumoWeak :
-		* LONG : Se(CandleVsSpanA = -1 AND CandleVsSpanB = -1 ) allora ClosePosition 
-		* SHORT: Se(CandleVsSpanA = 1 AND CandleVsSpanB = 1 ) allora ClosePosition 
+		* LONG : Se(CandleVsSpanA = -1 AND CandleVsSpanB = -1 ) allora CLOSE 
+		* SHORT: Se(CandleVsSpanA = 1 AND CandleVsSpanB = 1 ) allora CLOSE 
 	* KumoStrong :
-		* LONG : Se(CandleVsSpanA = -1 AND CandleVsSpanA = -1 AND CandlevsKumo = -1 ) allora  ClosePosition
-		* SHORT: Se(CandleVsSpanA = 1  AND CandleVsSpanB = 1  AND CandlevsKumo = 1  ) allora ClosePosition
+		* LONG : Se(CandleVsSpanA = -1 AND CandleVsSpanA = -1 AND CandlevsKumo = -1 ) allora  CLOSE
+		* SHORT: Se(CandleVsSpanA = 1  AND CandleVsSpanB = 1  AND CandlevsKumo = 1  ) allora CLOSE
 	* Stoploss :
-		* LONG : ClosePosition
-		* SHORT: ClosePosition
+		* LONG : CLOSE
+		* SHORT: CLOSE
   	
 # PROPERTY
 Property | Meaning | Default
