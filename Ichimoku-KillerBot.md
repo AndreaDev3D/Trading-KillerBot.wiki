@@ -5,6 +5,7 @@ Condition | Meaning
 ------------ | ------------- 
 ChikouVsKumoPast | Se la Chikou e sopra la kumo = 1<br/>Se la Chikou e sotto la kumo = -1 
 KumoFuture | Se SpanA é sopra SpanB = 1<br/>Se SpanA é sotto SpanB = -1
+KumoFutureCross | Se SpanA attraversa  SpanB dal basso verso l'alto = 1<br/>Se SpanA attraversa  SpanB dall'alto verso il basso = -1
 CandleVsSpanA | Se la candela attraversa Span A dal basso verso l'alto = 1<br/>Se la candela attraversa Span A dall'alto verso il basso = -1
 CandleVsSpanB | Se la candela attraversa Span B dal basso verso l'alto = 1<br/>Se la candela attraversa Span B dall'alto verso il basso = -1
 CandlevsKumo | Se low é sopra la Kumo = 1<br/>Se high e sotto la Kumo = -1
@@ -33,8 +34,8 @@ KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attrav
 		* Se(CandleVsSpanA = 1 AND CandleVsSpanB = 1 AND CandlevsKumo = 1 )<br/>**LONG** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
 		* Se(CandleVsSpanA = -1 AND CandleVsSpanB = -1 AND CandlevsKumo = -1 )<br/>**SHORT** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
 	* TwistKumoFutura :
-		* Se(KumoFuture = 1 )<br/>**LONG** AND KumoFuture = 0
-		* Se(KumoFuture = -1 )<br/>**SHORT** AND KumoFuture = 0
+		* Se(KumoFuture = 1 AND KumoFutureCross = 1)<br/>**LONG** AND KumoFuture = 0 AND KumoFutureCross = 0
+		* Se(KumoFuture = -1 AND KumoFutureCross = -1)<br/>**SHORT** AND KumoFuture = 0 AND KumoFutureCross = 0
 
 * CloseType AND isRoe
 	* TenkanWeak :
