@@ -5,88 +5,88 @@ Condition | Meaning
 ------------ | ------------- 
 ChikouVsKumoPast | Se la Chikou e sopra la kumo = 1<br/>Se la Chikou e sotto la kumo = -1 
 KumoFuture | Se SpanA é sopra SpanB = 1<br/>Se SpanA é sotto SpanB = -1
-CandleVsSpanA | Se la candela attraversa Span A dal basso verso l'alto = 1<br/>Se la candela attraversa Span A dall'alto verso il basso = -1
-CandleVsSpanB | Se la candela attraversa Span B dal basso verso l'alto = 1<br/>Se la candela attraversa Span B dall'alto verso il basso = -1
-CandlevsKumo | Se low é sopra la Kumo = 1<br/>Se high e sotto la Kumo = -1
-CandleVsTenkan | Se low é sopra la Tenkan = 1<br/>Se high e sotto la Tenkan = -1
-CandleVsKijun | Se low é sopra la Kijun = 1<br/>Se high e sotto la Kijun = -1
+CANDleVsSpanA | Se la cANDela attraversa Span A dal basso verso l'alto = 1<br/>Se la cANDela attraversa Span A dall'alto verso il basso = -1
+CANDleVsSpanB | Se la cANDela attraversa Span B dal basso verso l'alto = 1<br/>Se la cANDela attraversa Span B dall'alto verso il basso = -1
+CANDlevsKumo | Se low é sopra la Kumo = 1<br/>Se high e sotto la Kumo = -1
+CANDleVsTenkan | Se low é sopra la Tenkan = 1<br/>Se high e sotto la Tenkan = -1
+CANDleVsKijun | Se low é sopra la Kijun = 1<br/>Se high e sotto la Kijun = -1
 TenkanVsKumo | Se Tenkan é sopra la Kumo = 1<br/>Se Tenkan e sotto la Kumo = -1
 KijunVsKumo | Se Kijun é sopra la Kumo = 1<br/>Se Kijun e sotto la Kumo = -1
 TenkanKijunCross | Se Tenkan crossa verso l'alto la kijun = 1<br/>Se Tenkan crossa verso il basso la kijun = -1
 TenkanKijunCrossWeak | Se TenkanKijunCross = 1 e Tenkan e kijun sono sotto Kumo = 1<br/>Se TenkanKijunCross = -1 e Tenkan e kijun sono sopra Kumo = -1
 TenkanKijunCrossStrong | Se TenkanKijunCross = 1 e Tenkan e kijun sono sopra Kumo = 1<br/>Se TenkanKijunCross = -1 e Tenkan e kijun sono sotto Kumo = -1
-TenkanCandleCross | Se Tenkan attraversa una candela green = 1<br/>Se Tenkan attraversa una candela red = -1
-KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attraversa una candela red = -1
+TenkanCANDleCross | Se Tenkan attraversa una cANDela green = 1<br/>Se Tenkan attraversa una cANDela red = -1
+KijunCANDleCross | Se Kijun attraversa una cANDela green = 1<br/>Se Kijun attraversa una cANDela red = -1
 
 # LOGIC
 * OpenType  :
 	* AllSignals :
-		* Se(ChikouVsKumoPast = 1  and KumoFuture = 1  and CandleVsSpanA = 1  and CandleVsSpanB  = 1 and CandlevsKumo = 1 ) LongPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
-		* Se(ChikouVsKumoPast = -1 and KumoFuture = -1 and CandleVsSpanA = -1 and CandleVsSpanB  = -1 and CandlevsKumo = -1 ) ShortPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
+		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND CANDleVsSpanA = 1  AND CANDleVsSpanB  = 1 AND CANDlevsKumo = 1 ) LongPosition() CANDleVsSpanA= 0 CANDleVsSpanB= 0 CANDlevsKumo= 0
+		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND CANDleVsSpanA = -1 AND CANDleVsSpanB  = -1 AND CANDlevsKumo = -1 ) ShortPosition() CANDleVsSpanA= 0 CANDleVsSpanB= 0 CANDlevsKumo= 0
 	* StrongCross :
-		* Se(ChikouVsKumoPast = 1  and KumoFuture = 1  and TenkanKijunCrossStrong = 1 )  LongPosition() TenkanKijunCrossStrong = 0
-		* Se(ChikouVsKumoPast = -1 and KumoFuture = -1 and TenkanKijunCrossStrong = -1 ) ShortPosition() TenkanKijunCrossStrong= 0
+		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND TenkanKijunCrossStrong = 1 )  LongPosition() TenkanKijunCrossStrong = 0
+		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND TenkanKijunCrossStrong = -1 ) ShortPosition() TenkanKijunCrossStrong= 0
 	* WeakCross :
-		* Se(TenkanKijunWeakCross = 1, il minimo della candela al presente = maggiore di tenkan e kijun ) LongPosition() TenkanKijunWeakCross = 0
-		* Se(TenkanKijunWeakCross = -1, il massimo della candela al presente = minore di tenkan e kijun ) ShortPosition() TenkanKijunWeakCross = 0
+		* Se(TenkanKijunCrossWeak = 1, il minimo della cANDela al presente = maggiore di tenkan e kijun ) LongPosition() TenkanKijunCrossWeak = 0
+		* Se(TenkanKijunCrossWeak = -1, il massimo della cANDela al presente = minore di tenkan e kijun ) ShortPosition() TenkanKijunCrossWeak = 0
 	* BreakoutKumo :
-		* Se(CandleVsSpanA = 1, il valore di CandleVsSpanB = 1, il valore di  CandlevsKumo = 1 )  LongPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo = 0
-		* Se(CandleVsSpanA = -1, il valore di CandleVsSpanB = -1, il valore di  CandlevsKumo = -1 )  ShortPosition() CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
+		* Se(CANDleVsSpanA = 1, il valore di CANDleVsSpanB = 1, il valore di  CANDlevsKumo = 1 )  LongPosition() CANDleVsSpanA= 0 CANDleVsSpanB= 0 CANDlevsKumo = 0
+		* Se(CANDleVsSpanA = -1, il valore di CANDleVsSpanB = -1, il valore di  CANDlevsKumo = -1 )  ShortPosition() CANDleVsSpanA= 0 CANDleVsSpanB= 0 CANDlevsKumo= 0
 	* TwistKumoFutura :
 		* Se(KumoFuture = 1 ) LongPosition() KumoFuture = 0
 		* Se(KumoFuture = -1 ) ShortPosition() KumoFuture = 0
 
-* CloseType and isRoe
+* CloseType AND isRoe
 	* TenkanWeak :
-		* LONG : Se(TenkanCandleCross = 1) allora ClosePosition() TenkanCandleCross = 0
-		* SHORT: Se(TenkanCandleCross = -1 ) allora ClosePosition() TenkanCandleCross = 0
+		* LONG : Se(TenkanCANDleCross = 1) allora ClosePosition TenkanCANDleCross = 0
+		* SHORT: Se(TenkanCANDleCross = -1 ) allora ClosePosition TenkanCANDleCross = 0
 	* TenkanStrong :
-		* LONG : Se(CandleVsTenkan = 1 ) allora ClosePosition() CandleVsTenkan = 0
-		* SHORT: Se(CandleVsTenkan = -1 ) allora ClosePosition() CandleVsTenkan = 0
+		* LONG : Se(CANDleVsTenkan = 1 ) allora ClosePosition CANDleVsTenkan = 0
+		* SHORT: Se(CANDleVsTenkan = -1 ) allora ClosePosition CANDleVsTenkan = 0
 	* KijunWeak :
-		* LONG : Se(CandleCrossKijun = 1 ) allora ClosePosition() CandleCrossKijun = 0
-		* SHORT: Se(CandleCrossKijun = -1 ) allora ClosePosition() CandleCrossKijun = 0
+		* LONG : Se(KijunCANDleCross= 1 ) allora ClosePosition KijunCANDleCross= 0
+		* SHORT: Se(KijunCANDleCross= -1 ) allora ClosePosition KijunCANDleCross= 0
 	* KijunStrong :
-		* LONG : Se(CandleOutKijun = 1  ) allora ClosePosition() CandleOutKijun = 0
-		* SHORT: Se(CandleOutKijun = -1 ) allora ClosePosition() CandleOutKijun = 0
+		* LONG : Se(CANDleVsKijun = 1  ) allora ClosePosition CANDleVsKijun = 0
+		* SHORT: Se(CANDleVsKijun = -1 ) allora ClosePosition CANDleVsKijun = 0
 	* Kumo :
-		* LONG : Se(CandleVsSpanA = -1 || CandleVsSpanB = -1 ) allora ClosePosition()
-		* SHORT: Se(CandleVsSpanA = 1 || CandleVsSpanB = 1 ) allora ClosePosition()
+		* LONG : Se(CANDleVsSpanA = -1 OR CANDleVsSpanB = -1 ) allora ClosePosition
+		* SHORT: Se(CANDleVsSpanA = 1 OR CANDleVsSpanB = 1 ) allora ClosePosition
 	* ProfitClose :
-		* LONG : ClosePosition()
-		* SHORT: ClosePosition()
-* StopLossType and isNotRoe
+		* LONG : ClosePosition
+		* SHORT: ClosePosition
+* StopLossType AND isNotRoe
 	* TenkanWeak :
-		* LONG : Se(TenkanCandleCross = 1  ) allora ClosePosition() TenkanCandleCross = 0
-		* SHORT: Se(CandleVsTenkan = -1 ) allora	ClosePosition()	CandleVsTenkan = 0
+		* LONG : Se(TenkanCANDleCross = 1  ) allora ClosePosition TenkanCANDleCross = 0
+		* SHORT: Se(CANDleVsTenkan = -1 ) allora	ClosePosition	CANDleVsTenkan = 0
 	* TenkanStrong :
-		* LONG : Se(CandleVsTenkan = 1 ) allora ClosePosition()	CandleVsTenkan = 0
-		* SHORT: Se(TenkanCandleCross = -1  ) allora ClosePosition() TenkanCandleCross = 0
+		* LONG : Se(CANDleVsTenkan = 1 ) allora ClosePosition	CANDleVsTenkan = 0
+		* SHORT: Se(TenkanCANDleCross = -1  ) allora ClosePosition TenkanCANDleCross = 0
 	* KijunWeak :
-		* LONG : Se(CandleCrossKijun = 1 ) allora ClosePosition() CandleCrossKijun = 0
-		* SHORT: Se(CandleCrossKijun = -1 ) allora ClosePosition()  CandleCrossKijun = 0
+		* LONG : Se(KijunCANDleCross= 1 ) allora ClosePosition KijunCANDleCross= 0
+		* SHORT: Se(KijunCANDleCross= -1 ) allora ClosePosition  KijunCANDleCross= 0
 	* KijunStrong :
-		* LONG : Se(CandleOutKijun = 1 ) allora ClosePosition()  CandleOutKijun = 0
-		* SHORT: Se(CandleOutKijun = -1 ) allora ClosePosition()  CandleOutKijun = 0
+		* LONG : Se(CANDleVsKijun = 1 ) allora ClosePosition  CANDleVsKijun = 0
+		* SHORT: Se(CANDleVsKijun = -1 ) allora ClosePosition  CANDleVsKijun = 0
 	* KumoWeak :
-		* LONG : Se(CandleVsSpanA = -1 and CandleVsSpanB = -1 ) allora ClosePosition() 
-		* SHORT: Se(CandleVsSpanA = 1 and CandleVsSpanB = 1 ) allora ClosePosition() 
+		* LONG : Se(CANDleVsSpanA = -1 AND CANDleVsSpanB = -1 ) allora ClosePosition 
+		* SHORT: Se(CANDleVsSpanA = 1 AND CANDleVsSpanB = 1 ) allora ClosePosition 
 	* KumoStrong :
-		* LONG : Se(CandleVsSpanA = -1 and CandleVsSpanA = -1 and CandlevsKumo = -1 ) allora  ClosePosition()
-		* SHORT: Se(CandleVsSpanA = 1  and CandleVsSpanB = 1  and CandlevsKumo = 1  ) allora ClosePosition()
+		* LONG : Se(CANDleVsSpanA = -1 AND CANDleVsSpanA = -1 AND CANDlevsKumo = -1 ) allora  ClosePosition
+		* SHORT: Se(CANDleVsSpanA = 1  AND CANDleVsSpanB = 1  AND CANDlevsKumo = 1  ) allora ClosePosition
 	* Stoploss :
-		* LONG : ClosePosition()
-		* SHORT: ClosePosition()
+		* LONG : ClosePosition
+		* SHORT: ClosePosition
   	
 # PROPERTY
 Property | Meaning | Default
 ------------ | ------------- | -------------
-OnlySignal | Send only signal and NO POSITION will be opened | true
-TradingLot | Amount di Standard lot da investire | 0.01
+OnlySignal | Send only signal AND NO POSITION will be opened | true
+TradingLot | Amount di StANDard lot da investire | 0.01
 MinProfitInPips | Amount min di pips per chiudere la posizione in positivo | 300
 StopLossInPips | Amount min di pips per chiudere la posizione in negativo | 250
 OpenType | ------------- | ------------- 
-AllSignals | OpenType n1 | true
+AllSignals | 1 | true
 StrongCross | 2 | false
 WeakCross | 3 | false
 KumoBreakout | 4 | false
@@ -175,4 +175,4 @@ WIP
 # DOWNLOAD
 >[Ichimoku KillerBot.ex5](https://github.com/AndreaDev3D/Trading-KillerBot/raw/master/MT5%20Bot/Ichimoku%20KillerBot.ex5)
 
-##### disclaimere : This Bot library is intended to be used as is and does not guarantee any particular outcome or profit of any kind. Use it at your own risk!
+##### disclaimere : This Bot library is intended to be used as is AND does not guarantee any particular outcome or profit of any kind. Use it at your own risk!
