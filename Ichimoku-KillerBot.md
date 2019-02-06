@@ -58,11 +58,11 @@ KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attrav
 		* **SHORT**: CLOSE
 * StopLossType AND isNotRoe
 	* TenkanWeak :
-		* **LONG** : Se(TenkanCandleCross = 1  ) allora CLOSE AND TenkanCandleCross = 0
-		* **SHORT**: Se(CandleVsTenkan = -1 ) allora	CLOSE AND CandleVsTenkan = 0
+		* **LONG** : Se(TenkanCandleCross = -1  ) allora CLOSE AND TenkanCandleCross = 0
+		* **SHORT**: Se(CandleVsTenkan = 1 ) allora	CLOSE AND CandleVsTenkan = 0
 	* TenkanStrong :
-		* **LONG** : Se(CandleVsTenkan = 1 ) allora CLOSE  ANDCandleVsTenkan = 0
-		* **SHORT**: Se(TenkanCandleCross = -1  ) allora CLOSE AND TenkanCandleCross = 0
+		* **LONG** : Se(CandleVsTenkan = -1 ) allora CLOSE  ANDCandleVsTenkan = 0
+		* **SHORT**: Se(TenkanCandleCross = 1  ) allora CLOSE AND TenkanCandleCross = 0
 	* KijunWeak :
 		* **LONG** : Se(KijunCandleCross = 1 ) allora CLOSE AND KijunCandleCross= 0
 		* **SHORT**: Se(KijunCandleCross = -1 ) allora CLOSE AND  KijunCandleCross= 0
