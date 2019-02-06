@@ -30,8 +30,8 @@ KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attrav
 		* Se(TenkanKijunCrossWeak = 1 AND CandleVsTenkan = 1 AND CandleVsKijun = 1 )<br/>**LONG** AND TenkanKijunCrossWeak = 0
 		* Se(TenkanKijunCrossWeak = -1 AND CandleVsTenkan = -1 AND CandleVsKijun = -1 )<br/>**SHORT** AND TenkanKijunCrossWeak = 0
 	* BreakoutKumo :
-		* Se(CandleVsSpanA = 1, il valore di CandleVsSpanB = 1, il valore di  CandlevsKumo = 1 )<br/>**LONG** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
-		* Se(CandleVsSpanA = -1, il valore di CandleVsSpanB = -1, il valore di  CandlevsKumo = -1 )<br/>**SHORT** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
+		* Se(CandleVsSpanA = 1 AND CandleVsSpanB = 1 AND CandlevsKumo = 1 )<br/>**LONG** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
+		* Se(CandleVsSpanA = -1 AND CandleVsSpanB = -1 AND CandlevsKumo = -1 )<br/>**SHORT** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
 	* TwistKumoFutura :
 		* Se(KumoFuture = 1 )<br/>**LONG** AND KumoFuture = 0
 		* Se(KumoFuture = -1 )<br/>**SHORT** AND KumoFuture = 0
