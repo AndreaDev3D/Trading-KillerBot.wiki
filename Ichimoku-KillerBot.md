@@ -42,14 +42,14 @@ KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attrav
 		* **LONG** : Se(TenkanCandleCross = -1) allora CLOSE AND TenkanCandleCross = 0
 		* **SHORT**: Se(TenkanCandleCross = 1 ) allora CLOSE AND TenkanCandleCross = 0
 	* TenkanStrong :
-		* **LONG** : Se(CandleVsTenkan = 1 ) allora CLOSE AND CandleVsTenkan = 0
-		* **SHORT**: Se(CandleVsTenkan = -1 ) allora CLOSE AND CandleVsTenkan = 0
+		* **LONG** : Se(CandleVsTenkan = -1 ) allora CLOSE AND CandleVsTenkan = 0
+		* **SHORT**: Se(CandleVsTenkan = 1 ) allora CLOSE AND CandleVsTenkan = 0
 	* KijunWeak :
-		* **LONG** : Se(KijunCandleCross = 1 ) allora CLOSE AND KijunCandleCross= 0
-		* **SHORT**: Se(KijunCandleCross = -1 ) allora CLOSE AND KijunCandleCross= 0
+		* **LONG** : Se(KijunCandleCross = -1 ) allora CLOSE AND KijunCandleCross= 0
+		* **SHORT**: Se(KijunCandleCross = 1 ) allora CLOSE AND KijunCandleCross= 0
 	* KijunStrong :
-		* **LONG** : Se(CandleVsKijun = 1  ) allora CLOSE AND CandleVsKijun = 0
-		* **SHORT**: Se(CandleVsKijun = -1 ) allora CLOSE AND CandleVsKijun = 0
+		* **LONG** : Se(CandleVsKijun = -1  ) allora CLOSE AND CandleVsKijun = 0
+		* **SHORT**: Se(CandleVsKijun = 1 ) allora CLOSE AND CandleVsKijun = 0
 	* Kumo :
 		* **LONG** : Se(CandleVsSpanA = -1 OR CandleVsSpanB = -1 ) allora CLOSE
 		* **SHORT**: Se(CandleVsSpanA = 1 OR CandleVsSpanB = 1 ) allora CLOSE
