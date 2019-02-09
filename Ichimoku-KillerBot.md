@@ -22,17 +22,17 @@ KijunCandleCross | Se Kijun attraversa una candela green = 1<br/>Se Kijun attrav
 # LOGIC
 * OpenType  :
 	* AllSignals :
-		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND CandleVsSpanA = 1  AND CandleVsSpanB  = 1 AND CandlevsKumo = 1 )<br/>**LONG** AND CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
-		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND CandleVsSpanA = -1 AND CandleVsSpanB  = -1 AND CandlevsKumo = -1 )<br/>**SHORT** AND CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
+		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND CandlevsKumo = 1 )<br/>**LONG** AND CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
+		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND CandlevsKumo = -1 )<br/>**SHORT** AND CandleVsSpanA= 0 CandleVsSpanB= 0 CandlevsKumo= 0
 	* StrongCross :
-		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND TenkanKijunCrossStrong = 1 )<br/>**LONG** AND TenkanKijunCrossStrong = 0
-		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND TenkanKijunCrossStrong = -1 )<br/>**SHORT** TenkanKijunCrossStrong = 0
+		* Se(ChikouVsKumoPast = 1  AND KumoFuture = 1  AND TenkanKijunCrossStrong = 1 AND CandleVsTenkan = 1 AND CandleVsKijun = 1 )<br/>**LONG** AND TenkanKijunCrossStrong = 0
+		* Se(ChikouVsKumoPast = -1 AND KumoFuture = -1 AND TenkanKijunCrossStrong = -1 AND  CandleVsTenkan = -1 AND CandleVsKijun = -1  )<br/>**SHORT** TenkanKijunCrossStrong = 0
 	* WeakCross :
-		* Se(TenkanKijunCrossWeak = 1 AND CandleVsTenkan = 1 AND CandleVsKijun = 1 )<br/>**LONG** AND TenkanKijunCrossWeak = 0
-		* Se(TenkanKijunCrossWeak = -1 AND CandleVsTenkan = -1 AND CandleVsKijun = -1 )<br/>**SHORT** AND TenkanKijunCrossWeak = 0
+		* Se(TenkanKijunCrossWeak = 1 AND CandleVsTenkan = 1 AND CandleVsKijun = 1)<br/>**LONG** AND TenkanKijunCrossWeak = 0
+		* Se(TenkanKijunCrossWeak = -1 AND CandleVsTenkan = -1 AND CandleVsKijun = -1)<br/>**SHORT** AND TenkanKijunCrossWeak = 0
 	* BreakoutKumo :
-		* Se(CandleVsSpanA = 1 AND CandleVsSpanB = 1 AND CandlevsKumo = 1 )<br/>**LONG** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
-		* Se(CandleVsSpanA = -1 AND CandleVsSpanB = -1 AND CandlevsKumo = -1 )<br/>**SHORT** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
+		* Se(CandlevsKumo = 1 )<br/>**LONG** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
+		* Se(CandlevsKumo = -1 )<br/>**SHORT** AND CandleVsSpanA = 0 CandleVsSpanB = 0 CandlevsKumo = 0
 	* TwistKumoFutura :
 		* Se(KumoFuture = 1 AND KumoFutureCross = 1)<br/>**LONG** AND KumoFuture = 0 AND KumoFutureCross = 0
 		* Se(KumoFuture = -1 AND KumoFutureCross = -1)<br/>**SHORT** AND KumoFuture = 0 AND KumoFutureCross = 0
