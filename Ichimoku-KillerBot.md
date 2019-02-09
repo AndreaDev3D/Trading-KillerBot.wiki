@@ -3,9 +3,9 @@
 # CONDITION
 Condition | Meaning 
 ------------ | ------------- 
-ChikouVsKumoPast | Se la Chikou e sopra la kumo = 1<br/>Se la Chikou e sotto la kumo = -1 
-KumoFuture | Se SpanA é sopra SpanB = 1<br/>Se SpanA é sotto SpanB = -1
-KumoFutureCross | Se SpanA attraversa  SpanB dal basso verso l'alto = 1<br/>Se SpanA attraversa  SpanB dall'alto verso il basso = -1
+ChikouVsKumoPast | Se la Chikou e sopra la kumo Passata = 1<br/>Se la Chikou e sotto la kumo Passata = -1 
+KumoFuture | Se SpanA Futura é sopra SpanB Futura  = 1<br/>Se SpanA Futura  é sotto SpanB Futura = -1
+KumoFutureCross | Se SpanA Futura attraversa  SpanB Futura dal basso verso l'alto = 1<br/>Se SpanA Futura attraversa  SpanB Futura dall'alto verso il basso = -1
 CandleVsSpanA | Se la candela attraversa Span A dal basso verso l'alto = 1<br/>Se la candela attraversa Span A dall'alto verso il basso = -1
 CandleVsSpanB | Se la candela attraversa Span B dal basso verso l'alto = 1<br/>Se la candela attraversa Span B dall'alto verso il basso = -1
 CandlevsKumo | Se low é sopra la Kumo = 1<br/>Se high e sotto la Kumo = -1
