@@ -120,20 +120,20 @@ ShortPosition | 3
 
 OpenType | Value | Color
 ------------ | ------------- | ------------- 
-AllSignals | 1 | Red
-StrongCross | 2 | Red
-WeakCross | 3 | Red
-KumoBreakout | 4 | Red
-KumoTwistFutura | 5 | Red
+AllSignals | 1 | Green
+StrongCross | 2 | Blue
+WeakCross | 3 | Orange
+KumoBreakout | 4 | Yellow
+KumoTwistFutura | 5 | Purple
 
 CloseType | Value | Color
 ------------ | ------------- | ------------- 
-TenkanWeak | 1 | Red
-TenkanStrong | 2 | Red
-KijunWeak | 3 | Red
+TenkanWeak | 1 | LightBlue
+TenkanStrong | 2 | Blue
+KijunWeak | 3 | LightBlue
 KijunStrong | 4 | Red
 Kumo | 5 | Red
-Profit| 6 | Red
+Profit| 6 | Green
 
 StopLossType | Value | Color
 ------------ | ------------- | ------------- 
