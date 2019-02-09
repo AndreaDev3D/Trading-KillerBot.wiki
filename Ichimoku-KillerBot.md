@@ -122,7 +122,7 @@ OpenType | Value | Color
 ------------ | ------------- | ------------- 
 AllSignals | 1 | Green
 StrongCross | 2 | Blue
-WeakCross | 3 | Orange
+WeakCross | 3 | Red
 KumoBreakout | 4 | Yellow
 KumoTwistFutura | 5 | Purple
 
