@@ -8,4 +8,4 @@ Property | Meaning | Default
 Export Folder| The export output folder | string
 
 # DOWNLOAD
->[ColorizeDataExporter.algo](https://github.com/AndreaDev3D/Trading-KillerBot/raw/master/MT5%20Bot/Ichimoku%20KillerBot.ex5)
+>[ColorizeDataExporter.algo](https://github.com/AndreaDev3D/Trading-KillerBot/raw/master/cTrader%20Bot/Colorize%20DataExporter.algo)
